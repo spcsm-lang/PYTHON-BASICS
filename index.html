@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PyLearn | Learn Python Step by Step</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">Py</span><div><strong>PyLearn</strong><small>Learn Python step by step</small></div></div>
+  <button id="menuBtn" class="menu-btn" aria-label="Toggle lessons">☰ Lessons</button>
+</header>
+<div class="layout">
+  <aside id="sidebar">
+    <h3>Python Course</h3>
+    <p class="muted">14 beginner-friendly lessons</p>
+    <nav id="lessonNav"></nav>
+    <button id="quizNav" class="quiz-link">★ Quick Quiz & Certificate</button>
+  </aside>
+  <main>
+    <div class="eyebrow" id="lessonCount">LESSON 1 OF 14</div>
+    <h1 id="lessonTitle">Hello, Python!</h1>
+    <p id="lessonIntro" class="intro"></p>
+    <section class="panel">
+      <h2>Learn</h2><div id="lessonBody"></div>
+    </section>
+    <section class="panel">
+      <h2>Try it yourself</h2>
+      <p>Change the code if you like, then select <b>Run example</b>. This simple practice area demonstrates the output of the lesson's example.</p>
+      <textarea id="code" spellcheck="false"></textarea>
+      <div class="actions"><button id="runBtn">▶ Run example</button><button id="resetBtn" class="secondary">Reset code</button></div>
+      <pre id="output" class="output">Output appears here.</pre>
+      <p class="note">This learning demo shows prepared example outputs. To execute any Python code, use Python on your computer or an online Python editor.</p>
+    </section>
+    <section class="panel">
+      <h2>Practice question</h2><p id="practice"></p>
+      <button id="showAnswer" class="secondary">Show suggested answer</button>
+      <p id="answer" class="answer hidden"></p>
+    </section>
+    <div class="pager"><button id="prevBtn" class="secondary">← Previous</button><button id="nextBtn">Next lesson →</button></div>
+  </main>
+</div>
+<footer>PyLearn • A beginner's guide to Python • Created for learning and practice</footer>
+<script src="script.js"></script>
+</body>
+</html>
